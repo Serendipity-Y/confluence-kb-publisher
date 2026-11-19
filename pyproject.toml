@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "confluence-kb-publisher"
+version = "0.1.0"
+description = "Preview, publish, and verify a single Confluence knowledge-base page"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["markdown-it-py==4.2.0"]
+
+[project.scripts]
+confluence-kb-publisher = "confluence_kb_publisher:main"
+
+[tool.setuptools]
+py-modules = ["confluence_kb_publisher"]
